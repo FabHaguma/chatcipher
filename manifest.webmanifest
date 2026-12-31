@@ -1,0 +1,15 @@
+{
+  "name": "Chat Cipher",
+  "short_name": "Chat Cipher",
+  "description": "Write and read secret messages in your browser.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#062c1f",
+  "theme_color": "#afefd3",
+  "icons": [
+    { "src": "assets/images/icon.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/images/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
